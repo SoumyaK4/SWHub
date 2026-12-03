@@ -59,7 +59,7 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 | Destination | Find your next activity |
 | --- | --- |
 | **Puzzles** | Practise collections and topics, take exams, revisit mistakes with spaced repetition, save favourites, or try Breakthrough and Subjects. |
-| **Tools** | Study on a local board, analyse with KataGo, practise drills in Game Focus, explore Joseki, search game patterns, browse Pro Records, record live or filmed games with Video to SGF and follow KataGo’s score as moves arrive, play against local or cloud KataGo on a physical board, or contribute to KataGo. |
+| **Tools** | Study on a local board, analyse with KataGo, practise drills in Game Focus, explore Joseki, search game patterns, browse Pro Records, record games from a camera, video or shared browser tab with Video to SGF, follow KataGo’s score as moves arrive, play against local or cloud KataGo on a physical board, or contribute to KataGo. The + menu links to related Tools. |
 | **Play** | Climb Career Mode, connect to OGS, KGS, Pandanet, FoxWQ or Tygem, join OGS Kibitz rooms, play up to six OGS games at once in desktop Simuls, explore Variant Server, race through Tsumego Battles, or share a Teaching Room. |
 | **Lectures** | Download BadukTube data, search titles or indexed board patterns offline, then watch matching video moments in the app or your browser. |
 | **Me** | Follow your progress, activity and personal bests, link playing profiles, and optionally sync training statistics. |
@@ -69,8 +69,8 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 - **Build your reading strength.** Grading and Endgame exams, Time Frenzy, adaptive Ranked Mode, custom exams and spaced repetition.
 - **Try a new challenge.** Breakthrough mixes Best move and Who is ahead with 60-second puzzles. Subjects offers eight categories with kyu/dan progression and HumanSL opponents.
 - **Learn from your games.** Use KataGo suggestions, rank-guided variations, score and win-rate graphs, and performance reports. Open OGS’s score graph after a match. Game Focus imports 19×19 games from files and supported servers, including Tygem, and offers offline reviews and drills.
-- **Make a study library.** Edit SGFs, scan board positions, and convert numbered kifu photos to SGF with close-ups for unclear numbers. Browse downloadable Joseki or search your games with Kombilo.
-- **Play at your pace.** Career Mode offers HumanSL opponents, random styles and an 18K–9D ladder. Online servers retain their own rules and controls.
+- **Make a study library.** Edit SGFs, review saved analysis or guess the next move offline, scan board positions, and convert numbered kifu photos to SGF with close-ups for unclear numbers. Browse downloadable Joseki or search your games with Kombilo.
+- **Play at your pace.** Career Mode offers HumanSL opponents, random styles and an 18K–9D ladder. Online servers retain their own rules and controls. On Android, you can enable turn notifications for OGS correspondence games.
 - **Settle into your own layout.** Phone, tablet and desktop layouts, board themes, dark palettes, resizable panels and configurable shortcuts. Android tablets adapt when rotated, where space permits.
 
 ## Get started
@@ -126,16 +126,11 @@ Keep your existing username and key always securely saved somewhere because its 
 <details>
 <summary><strong>How do I back up or move my data?</strong></summary>
 
-**On Android**, open **Settings → Backup and restore**. Statistics and Game Focus have separate exports:
+Open **Settings → Backup and restore**. Back up settings and custom artwork, statistics, Game Focus, Local Board and Career progress, Pattern Search databases, and game files saved in SWHub’s folders. Choose one section, any combination, or all sections in one ZIP.
 
-| Backup | Includes | Restoring it |
-| --- | --- | --- |
-| **Statistics** | Training history, favourites, SRS, Subjects/Breakthrough progress, and your linked username and sync key. | Replaces local training statistics and account linkage. Keep the backup private. |
-| **Game Focus ZIP** | All profiles, the selected profile, accounts, imported games, saved analysis, drills and review history. | Validates the archive, then replaces the entire local Game Focus library. Close Game Focus first. Training statistics are unaffected. |
+**Restore from file** lets you choose what to restore, including from older Statistics DB and Game Focus ZIP backups. Restore replaces selected settings, progress and the Game Focus library. It adds Pattern Search databases and game files alongside your existing files. Close Game Focus before restoring it and close Pattern Search before backing up or restoring its databases.
 
-**On desktop**, close SWHub before copying data then backup everything from `Documents/SWHub`. Upgraded Mac installations may retain that folder under `~/Library/Containers/com.soumyak4.swhub/Data/Documents/SWHub`. Keep that existing container when updating.
-
-**App settings and Career progress** cannot be backed up.
+Keep backups private because a statistics backup can contain your leaderboard sync key. Saved passwords and device-specific engine setup stay on the original device. Downloadable content can be reinstalled, and files saved outside SWHub’s folders need their own copies.
 
 When upgrading from v0.2.12 or earlier to v0.2.14 or later, install and open v0.2.13 and let saved-data preparation finish. Later versions check existing installations before opening their data. Fresh installations do not need the intermediate version. Existing statistics backup files remain supported. From v0.2.13 or v0.2.14, update normally.
 
@@ -183,7 +178,7 @@ SWHub checks for updates on every app launch. You can read release notes before 
 
 SWHub integrates unofficial FoxWQ & Tygem Clients. Server compatibility and account safety cannot be guaranteed. Consider using a spare account.
 
-The tsumegos mainly come from [https://steamcommunity.com/app/1264970/workshop/](https://steamcommunity.com/app/1264970/workshop/) and some other sources like [OGS](https://online-go.com/puzzles), [GoMagic](https://gomagic.org/downloads/), [TsumegoDojo](http://tsumegodojo.wordpress.com/), [Tsumego Villain](https://github.com/tasuki/tsumego-villain) etc.
+The tsumegos mainly sourced from [https://mkrukov.ru/](https://mkrukov.ru/blog/vse-o-nastolnoy-igre-go-weiqi-baduk-igo/) and some other sources like [OGS](https://online-go.com/puzzles), [GoMagic](https://gomagic.org/downloads/), [TsumegoDojo](http://tsumegodojo.wordpress.com/), [Tsumego Villain](https://github.com/tasuki/tsumego-villain) etc.
 
 </details>
 

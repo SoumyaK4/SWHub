@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.2.18
+
+- Browse Pro Records by date in List or Grid, with opening previews and a Show results control that also applies when opening a game for review.
+  - Search across public archives with ALL selected on first use. Pro Records remembers your source, view and result setting.
+  - Read recognized outcomes in the app language and see published Roman spellings for known players where supported. Hover or long-press a romanized name to see the archive spelling.
+  - Use Date range in Pro Records to search older archive pages automatically. Pick dates in a compact calendar or type them directly, then stop or continue the search as needed.
+  - Show professional ranks in a consistent format such as 9P in Pro Records and downloaded SGFs. Pace requests to each archive independently and pause an archive when it returns a rate limit.
+- Enable Android turn notifications for OGS correspondence games from the OGS sign-in screen or Ongoing. Tap an alert to open the game in your browser.
+- Keep the last valid OGS Ongoing list when a refresh returns an incomplete response.
+- With Stone animation enabled in Appearance, a ring expands and fades when a stone lands.
+- Show the live camera and detected grid during alignment and recording in Video to SGF and Camera vs KataGo. Hold the recorded board to see the top-down camera view. Find grids on rotated and foreshortened boards and distinguish black stones from dark wood grain.
+  - Use Add missing moves from the Video to SGF recording screen to pause and enter missed moves in order.
+  - Automatically correct the last recorded move and add the reply when a steady, clear view confirms the legal sequence. Keep the previous line as a variation.
+  - Keep readable grid corners clear of uncertainty rings near dark borders. In Camera vs KataGo, mark the requested move in KataGo’s stone color and confirm it when a legal human reply is already visible.
+  - Crop shared browser tabs and windows to the area where the board will appear before sending frames to Video to SGF.
+- Use just your OGS username on Me to load rank history and win/loss charts from public data.
+- Guess the next move offline from SGF Tools in Local Board or Drills in Game Focus. Saved AI suggestions give partial credit based on point loss, and a plain SGF gives one point for matching the recorded move. Game Focus prompts only on your side. Review each session by phase and retry missed positions.
+- Choose Mistakes for the upper-left panel in wide Game Focus saved reviews. Select a focus-player mistake to jump to the position before it. Compact saved reviews put the graph above the board and the review details below it.
+- Follow the selected rank for point-loss thresholds in regular KataGo, or use your manual sliders. Game Focus can use each game's analysis rank for the drill cutoff. The automatic 19×19 values are based on recent OGS games.
+- Review saved analysis from KaTrain, Lizzie, LizGoban, Sabaki, AI Sensei, and supported OGS AI Review exports in Local Board and KataGo. Recognized analysis opens without starting the engine.
+- Open Books, Clock, Roadmap (Guide), Remote KataGo and SGF Music from the + menu on Tools. The button floats on wide screens and appears in the app bar on compact screens.
+- Back up and restore SWHub from Settings on Windows, Linux, macOS and Android. Save settings, statistics, Game Focus, study and Career progress, Pattern Search databases and managed game files separately or together. Older Statistics and Game Focus backups still restore.
+- Keep the first ordinary Tygem prediction window open through the 50th stone placement, matching the current Global client.
+  - Preserve Tygem clock settings when exporting SGFs from GIB archives, live games and linked Review rooms, including records imported into Game Focus.
+- Download larger BadukTube catalogues in parts. The latest catalogue requires SWHub v0.2.18 or later. Keep the installed catalogue if an update fails verification.
+  - Expand BadukTube pattern coverage from 448 to 1,169 indexed lectures and 592,745 board positions.
+- Download the updated Joseki dictionary with 636,121 playable positions and English descriptions.
+- Retired the regular Count type and tags. Older puzzle downloads and backups still open, with progress for supported puzzles preserved. Breakthrough shows Who is ahead under its own name.
+
 ## 0.2.17
 
 - Start ordinary local Android KataGo analysis with the faster saved board profile and load HumanSL when rank guidance needs it.
