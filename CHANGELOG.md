@@ -1,5 +1,45 @@
 # Changelog
 
+## 0.2.19
+
+- Improved performance
+  - Step through large Local Board studies more smoothly, including with the game tree open.
+  - Step through large OGS reviews more smoothly and paint the Me activity grid with less work on repeat visits.
+  - Reuse recent Lectures pattern results and switch Pattern Search chart grouping without another search. Restore saved Pattern Search, Game Focus and KataGo charts without blocking the board or page on cache reads.
+  - Open large exam histories and SRS statistics faster by loading entries as you scroll.
+  - Follow moves more smoothly in large Teaching Room studies. Desktop Video to SGF reuses recently decoded frames when revisiting the same timestamps.
+  - Keep the app responsive while exporting statistics and validating statistics backups for restore.
+- Keep the existing continuation when you go back and pass in Local Board or on the Pattern Search board.
+- Start the Linux AppImage and play Lectures videos with the included WebKitGTK and GStreamer runtime.
+- Keep Tools > Joseki responsive while the offline dictionary loads, so you can go back before the board appears.
+- Load Pro Records by day, newest first. Finish the current day's available games before showing an older date. Use Stop to pause and Load more to resume.
+- Show board sizes from FoxWQ's public game list in Game Focus previews.
+- Export Game Focus drills as a ZIP with a separate SGF for each drill. Export all active drills to group counting and missed chances in their own folders and move mistakes by game phase and board region.
+- Japanese (日本語) and Korean (한국어) language support.
+- Initial Android Local KataGo setup with Smallest compares compatible engines on a full 19×19 game. Catalogs can offer MNN for HumanSL alongside Eigen or OpenCL search.
+  - Download local Android KataGo engines and their catalog from the dedicated Android-KataGo prerelease.
+  - Choose Smallest, Smaller, Medium or Large in Android Local KataGo settings. Download and test the selected model before switching, or delete a model download to reclaim its space. Compatible CPU engines can run the converted analysis models with MNN.
+  - Turn on Faster local searches in Android Local KataGo settings to cap regular searches at half the active engine’s measured peak visits per second. Lower visit limits still apply.
+- Practise Subjects offline on Android after enabling Local KataGo. Retry resumes the current attempt after the local engine pauses.
+- Find the grid automatically in Image to SGF, Kifu to SGF, Video to SGF and Camera vs KataGo, with improved detection on crowded physical boards. Drag the corners when you need to adjust alignment manually.
+  - Read stones more reliably in dim light and glare, and recover the reviewed corner order when a moving board returns to view. On Android, the live camera and grid rotate together, and the front camera preview is unmirrored.
+  - Recover more stone readings in motion blur when the grid can still be tracked. On Android, switch between available cameras and zoom out to a wider lens on supported phones.
+  - Recover up to two legal moves after Video to SGF loses the board view. Enter longer sequences with Add missing moves.
+  - Use only the objective KataGo model for the Video to SGF score graph on Android. Passing no longer biases Local or Tenuki toward a corner in Camera vs KataGo and Career.
+  - Pass, resign or undo your last turn directly in Camera vs KataGo. After the game, open it in KataGo to review saved analysis and automatically fill gaps along the played line.
+  - Turn on Reactions in Camera vs KataGo setup to hear Jeff react to costly moves in any game mode. With Follow selected rank enabled, teaching and reactions use thresholds based on the opponent rank and board size.
+- Choose New game in Local Board to set the board size, handicap and optional game details in one dialog.
+- Tygem automatch shows “No one accepted the match request” when a request goes unaccepted. Pandanet stops searching when the server ends the queue, so you can start another search.
+- Keep declined OGS invitations out of the list during refresh and show user and broadcast rooms before automatic rooms in Kibitz.
+- Pause clocks and moves during KGS match preparation. Keep Japanese overtime counts accurate on Pandanet and wait for the matching score confirmation before ending the game.
+- Let stalled Tygem Watch requests time out so other rooms can reconnect. Keep Decline available during automatch and enable Accept after the search ends.
+- Keep your Tygem countdown running during your turn and send its current time to the room. Pausing a Tygem mini-game keeps the displayed time at the point it stopped.
+- Keep the final clock values on completed OGS boards when late updates arrive.
+- Use the game’s rules and exact komi in Estimate for FoxWQ watch rooms. Preserve scoring settings when loading OGS and KGS games, and require known komi for estimates in OGS, KGS and Pandanet.
+- Restore Cancel matching when FoxWQ refuses to cancel a search, and show when cancellation is waiting for FoxWQ.
+- Refresh Variant Server lobby filters when switching from Ongoing, reconnect after invalid room data, and keep Retry available if a room fails to open.
+- Restore from a SWHub backup ZIP, including ZIPs made in v0.2.18. If you have a standalone Statistics database or Game Focus ZIP, import it in v0.2.18 and back up that section as a new SWHub ZIP before updating.
+
 ## 0.2.18
 
 - Browse Pro Records by date in List or Grid, with opening previews and a Show results control that also applies when opening a game for review.

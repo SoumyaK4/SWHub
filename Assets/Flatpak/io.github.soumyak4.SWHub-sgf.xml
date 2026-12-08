@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-go-sgf">
+    <comment>Smart Game Format</comment>
+    <magic priority="80">
+      <match type="string" value="(;" offset="0:64"/>
+    </magic>
+    <glob pattern="*.sgf" weight="80"/>
+    <glob pattern="*.SGF" weight="80"/>
+    <alias type="application/x-sgf"/>
+    <alias type="text/x-sgf"/>
+  </mime-type>
+</mime-info>

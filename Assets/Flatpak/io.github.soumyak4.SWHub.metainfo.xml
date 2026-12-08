@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.soumyak4.SWHub</id>
+  <name>SWHub</name>
+  <summary>Study, review, and play Go</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary=https://github.com/SoumyaK4/SWHub/blob/SWHub/LICENSE.md</project_license>
+  <developer id="io.github.soumyak4">
+    <name>SoumyaK4</name>
+  </developer>
+  <description>
+    <p>
+      Study Go, also known as Baduk or Weiqi, with a local board and a library
+      of game records. Practise tsumego, review games with KataGo and find
+      positions with pattern search.
+    </p>
+    <p>
+      Play and review games on supported Go servers, or browse indexed
+      lectures and jump to matching board positions. Downloadable puzzles and
+      saved reviews are available offline.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.soumyak4.SWHub.desktop</launchable>
+  <provides>
+    <binary>swhub</binary>
+    <mediatype>application/x-go-sgf</mediatype>
+  </provides>
+  <url type="homepage">https://github.com/SoumyaK4/SWHub</url>
+  <url type="bugtracker">https://github.com/SoumyaK4/SWHub/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Practise Go puzzles</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/ed29b9b209ce0573b75d9dffa7d098d30bdcbe1d/Images/Screenshots/Puzzles.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Open the study and analysis tools</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/ed29b9b209ce0573b75d9dffa7d098d30bdcbe1d/Images/Screenshots/Tools.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Choose where to play</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/ed29b9b209ce0573b75d9dffa7d098d30bdcbe1d/Images/Screenshots/Play.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.2.18" date="2026-12-03">
+      <url>https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.18</url>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1">
+    <content_attribute id="money-gambling">moderate</content_attribute>
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-audio">moderate</content_attribute>
+  </content_rating>
+</component>

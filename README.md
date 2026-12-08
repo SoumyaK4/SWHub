@@ -26,7 +26,7 @@
 
 SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumego, analyse games with KataGo, build a study library and play online.
 
-## A look inside
+## SWHub at a glance
 
 <!-- <p align="center">
   <a href="https://www.youtube.com/watch?v=VIDEO_ID">
@@ -77,12 +77,12 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 
 1. **[Download SWHub](https://github.com/SoumyaK4/SWHub/releases/latest)** for Windows, Linux, macOS or Android.
 2. **Choose a starting point.** Open Puzzles for reading practice, Tools for study, Play for games, or Lectures for BadukTube videos. Puzzles, Joseki and Lectures offer their data downloads when first opened. Installed data works offline, puzzle-data updates take effect after restarting SWHub.
-3. **Set up KataGo when you need it.** Use desktop Auto Setup or connect a remote engine for analysis. Career and Subjects need both regular KataGo and HumanSL. The [cloud notebooks below](#free-cloud-katago) offer another way to get started.
+3. **Set up KataGo when you need it.** Use desktop Auto Setup, Android Local KataGo, or a remote engine. Career and Subjects need both regular KataGo and HumanSL. The [cloud notebooks below](#free-cloud-katago) offer another way to get started.
 4. **Find help inside the app.** Open **Settings → FAQ** or the **?** button for detailed feature guides. On desktop, **F1** opens shortcut search and **F2** opens Settings. Other app shortcuts are opt-in.
 
-> **Android local KataGo is experimental.** Open **Settings → Local KataGo** to download and test it, then enable it. Local engine choices stay hidden until enabled. It compares compatible CPU/GPU engines, using a compact older analysis model for speed and the original HumanSL model. The smaller analysis model is weaker. Available backends depend on your phone and the published downloads. Remote engine is always available.
+> **Android local KataGo is experimental.** Open **Settings → Local KataGo** to choose an analysis model, download and test it, then enable it. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. The app compares compatible CPU/GPU engines with the original HumanSL model. Available backends depend on your phone and the published downloads. Remote engines remain available.
 
-Requires Windows 10 1809+, macOS 11+ or Android 7+. Linux needs WebKitGTK 4.1 and GStreamer video codecs. On Ubuntu/Debian, install `libwebkit2gtk-4.1-0`, `gstreamer1.0-plugins-bad` and `gstreamer1.0-libav`.
+Requires Windows 10 1809+, macOS 11+ or Android 7+.
 
 On Linux, unlock your desktop keyring before opening SWHub. Saved server passwords use device secure storage and are not included in app backups.
 
@@ -106,7 +106,7 @@ More detailed guides and controls are available in **Settings → FAQ** inside S
 
 Downloaded puzzles and Joseki, Local Board, Pattern Search libraries, local statistics, saved SGFs and completed Game Focus reviews. Local KataGo also works offline after setup.
 
-Subjects and Career need a running engine. Using a remote engine requires internet, as do online play, cloud analysis, profile imports and sync.
+Subjects and Career work offline with a configured local KataGo engine and HumanSL. On Android, test and enable Local KataGo in Settings first. Remote engines, online play, cloud analysis, profile imports and sync require internet.
 
 </details>
 
@@ -128,11 +128,13 @@ Keep your existing username and key always securely saved somewhere because its 
 
 Open **Settings → Backup and restore**. Back up settings and custom artwork, statistics, Game Focus, Local Board and Career progress, Pattern Search databases, and game files saved in SWHub’s folders. Choose one section, any combination, or all sections in one ZIP.
 
-**Restore from file** lets you choose what to restore, including from older Statistics DB and Game Focus ZIP backups. Restore replaces selected settings, progress and the Game Focus library. It adds Pattern Search databases and game files alongside your existing files. Close Game Focus before restoring it and close Pattern Search before backing up or restoring its databases.
+**Restore from file** lets you choose which sections to restore from a SWHub backup ZIP. Restore replaces selected settings, progress and the Game Focus library. It adds Pattern Search databases and game files alongside your existing files. Close Game Focus before restoring it and close Pattern Search before backing up or restoring its databases.
+
+If you have an older standalone Statistics database or Game Focus ZIP, import it in v0.2.18 and back up that section as a new SWHub ZIP before updating.
 
 Keep backups private because a statistics backup can contain your leaderboard sync key. Saved passwords and device-specific engine setup stay on the original device. Downloadable content can be reinstalled, and files saved outside SWHub’s folders need their own copies.
 
-When upgrading from v0.2.12 or earlier to v0.2.14 or later, install and open v0.2.13 and let saved-data preparation finish. Later versions check existing installations before opening their data. Fresh installations do not need the intermediate version. Existing statistics backup files remain supported. From v0.2.13 or v0.2.14, update normally.
+When upgrading from v0.2.12 or earlier to v0.2.14 or later, install and open v0.2.13 and let saved-data preparation finish. Later versions check existing installations before opening their data. Fresh installations can install the latest version directly.
 
 </details>
 

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=SWHub
+Comment=Study, review, and play Go
+Exec=swhub %f
+Icon=io.github.soumyak4.SWHub
+Terminal=false
+StartupNotify=true
+StartupWMClass=io.github.soumyak4.SWHub
+Categories=Game;BoardGame;
+MimeType=application/x-go-sgf;application/x-sgf;text/x-sgf;
+Keywords=Go;Igo;Baduk;Weiqi;SGF;Tsumego;KataGo;Chess;FoxWQ;Tygem;Pandanet;KGS;OGS;
