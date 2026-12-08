@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright [2026] [SoumyaK4] -->
 <component type="desktop-application">
   <id>io.github.soumyak4.SWHub</id>
   <name>SWHub</name>
@@ -10,14 +11,10 @@
   </developer>
   <description>
     <p>
-      Study Go, also known as Baduk or Weiqi, with a local board and a library
-      of game records. Practise tsumego, review games with KataGo and find
-      positions with pattern search.
+      Study Go, also known as Baduk or Weiqi, with a local board and a library of game records. Practise tsumego, review games with KataGo and find positions with pattern search.
     </p>
     <p>
-      Play and review games on supported Go servers, or browse indexed
-      lectures and jump to matching board positions. Downloadable puzzles and
-      saved reviews are available offline.
+      Play and review games on OGS, KGS, IGS/Pandanet, FoxWQ and TygemGo, or browse indexed lectures and jump to matching board positions. 
     </p>
   </description>
   <launchable type="desktop-id">io.github.soumyak4.SWHub.desktop</launchable>
