@@ -1,6 +1,6 @@
 # Two Free Ways to Run Cloud KataGo
 
-```Last updated: 26 Nov 2026, Katago v1.18.2```
+```Last updated: 18 Dec 2026, Katago v1.19.0```
 
 These two options can be used **individually or together**, depending on how much cloud GPU time you need.
 

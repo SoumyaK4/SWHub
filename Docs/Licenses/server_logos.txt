@@ -7,8 +7,7 @@ are not relicensed under SWHub's source-code license. All applicable copyright
 and trademark rights remain with the respective owners. Public availability
 of an image is not a general-purpose redistribution license.
 
-Retrieved 2026-09-09. Image files are retained byte-for-byte as downloaded;
-Flutter scales them proportionally without recoloring or cropping.
+Retrieved 2026-09-09 and retained byte-for-byte as downloaded. Flutter scales the artwork proportionally without recoloring or cropping.
 
 OGS: assets/images/servers/ogs.png
 Owner/source: Online-Go.com
@@ -33,6 +32,14 @@ Owner/source: Pandanet; the official homepage's "Pandanet logo" image.
 https://pandanet-igs.com/communities/pandanet
 https://pandanet-igs.com/assets/pandalogo-e378bf0a0f7a3cc0b6afe07d7b5467ce70b5956c36fdd62de6f5ad83104ff9a1.png
 No standalone permissive asset license was found on the source page.
+
+Tygem: assets/images/servers/tygem.png
+Owner/source: Tygem Global, the installed client supplied for this integration.
+Extracted 2026-11-05 from the original 128 by 128, 32-bit frame in
+TygemGlobal.ico. Converted its ICO bitmap to PNG without resizing, recoloring
+or cropping. Source icon SHA-256 is recorded in doc/online/tygem.md.
+No standalone permissive asset license is asserted. This use identifies the
+actual Tygem connection in SWHub.
 
 
 Fox uses its pre-existing private local wordmark asset; it is not part of this

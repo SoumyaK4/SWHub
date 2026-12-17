@@ -1,0 +1,23 @@
+Tygem profile artwork
+====================
+
+The assets in assets/images/tygem/ contain the original zodiac portrait atlas
+and special portraits from Tygem Global's GCommonImage.VXR, supplied in the
+installed native client used for this integration. They identify server-selected
+Tygem user portraits.
+
+The embedded 345 by 376 bitmap was converted losslessly to PNG. No artwork
+was redrawn, recolored, resized or cropped. The complete three-column,
+four-row atlas retains its native 115 by 94 frame geometry and background.
+The silver portrait was also converted losslessly from BMP to PNG. The
+zen6-ai.gif, game_ai.gif, pair_ai_white.gif and pair_ai_black.gif animations
+and katago_ai.png are retained byte-for-byte, including animation timing and
+image metadata. Every special portrait has its native 115 by 94 dimensions.
+Source ranges, SHA-256 digests and decoded-pixel verification are recorded in
+tool/tygem/avatar_assets.json. The extractor is
+tool/tygem/extract_avatar_assets.py.
+
+All applicable copyright and trademark rights remain with Tygem and the
+respective artwork owners. The artwork is not SWHub branding and is not
+relicensed under SWHub's source-code license. No standalone permissive asset
+license is asserted.

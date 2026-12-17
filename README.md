@@ -69,7 +69,7 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 - **Build your reading strength.** Grading and Endgame exams, Time Frenzy, adaptive Ranked Mode, custom exams and spaced repetition.
 - **Try a new challenge.** Breakthrough mixes Best move and Who is ahead with 60-second puzzles. Subjects offers eight categories with kyu/dan progression and HumanSL opponents.
 - **Learn from your games.** Use KataGo suggestions, rank-guided variations, score and win-rate graphs, and performance reports. Open OGS’s score graph after a match. Game Focus imports 19×19 games from files and supported servers, including Tygem, and offers offline reviews and drills.
-- **Make a study library.** Edit SGFs, review saved analysis or guess the next move offline, scan board positions, and convert numbered kifu photos to SGF with close-ups for unclear numbers. Browse downloadable Joseki or search your games with Kombilo.
+- **Make a study library.** Edit SGFs, practise key mistakes from an SGF in KataGo, or guess the next move in Local Board. Import SGF puzzles or folders in **Tools → + → Local Tsumego Collections**. Subfolders become sections you can practise on their own, with completion rings that track correct solves on this device. Browse downloadable Joseki or search your games with Kombilo. Scan board positions and convert numbered kifu photos to SGF.
 - **Play at your pace.** Career Mode offers HumanSL opponents, random styles and an 18K–9D ladder. Online servers retain their own rules and controls. On Android, you can enable turn notifications for OGS correspondence games.
 - **Settle into your own layout.** Phone, tablet and desktop layouts, board themes, dark palettes, resizable panels and configurable shortcuts. Android tablets adapt when rotated, where space permits.
 
@@ -80,9 +80,9 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 3. **Set up KataGo when you need it.** Use desktop Auto Setup, Android Local KataGo, or a remote engine. Career and Subjects need both regular KataGo and HumanSL. The [cloud notebooks below](#free-cloud-katago) offer another way to get started.
 4. **Find help inside the app.** Open **Settings → FAQ** or the **?** button for detailed feature guides. On desktop, **F1** opens shortcut search and **F2** opens Settings. Other app shortcuts are opt-in.
 
-> **Android local KataGo is experimental.** Open **Settings → Local KataGo** to choose an analysis model, download and test it, then enable it. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. The app compares compatible CPU/GPU engines with the original HumanSL model. Available backends depend on your phone and the published downloads. Remote engines remain available.
+> **Android local KataGo is experimental.** Open **Settings → Local KataGo** to choose an analysis model, download and test it, then enable it. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. Board analysis installs first. Choose **Download and test HumanSL** to add rank-based features locally. The app tests these profiles separately. Smallest CPU board analysis can start with 768 MiB available. HumanSL, larger models, and GPU profiles require at least 1 GiB available at launch. Setup tests three positions from a 19×19 game and has a ten-minute deadline. Phones with up to 4 GiB of RAM use one search thread. From SWHub 0.2.20, **Repair or update downloads** offers KataGo 1.19.0 for stock CPU and FP32 OpenCL. Available backends depend on your phone and the published downloads. Remote engines remain available.
 
-Requires Windows 10 1809+, macOS 11+ or Android 7+.
+Requires Windows 10 1809+, macOS 11+ or Android 7+. The Linux AppImage includes WebKitGTK and the GStreamer plugins used for Lectures playback.
 
 On Linux, unlock your desktop keyring before opening SWHub. Saved server passwords use device secure storage and are not included in app backups.
 
@@ -104,9 +104,9 @@ More detailed guides and controls are available in **Settings → FAQ** inside S
 <details>
 <summary><strong>What works offline?</strong></summary>
 
-Downloaded puzzles and Joseki, Local Board, Pattern Search libraries, local statistics, saved SGFs and completed Game Focus reviews. Local KataGo also works offline after setup.
+Downloaded puzzles and Joseki, Local Board, Local Tsumego Collections, Pattern Search libraries, local statistics, saved SGFs and completed Game Focus reviews. Local KataGo also works offline after setup.
 
-Subjects and Career work offline with a configured local KataGo engine and HumanSL. On Android, test and enable Local KataGo in Settings first. Remote engines, online play, cloud analysis, profile imports and sync require internet.
+Subjects and Career work offline with a configured local KataGo engine and HumanSL. On Android, test and enable Local KataGo in Settings and use **Download and test HumanSL**. Remote engines, online play, cloud analysis, profile imports and sync require internet.
 
 </details>
 
@@ -126,9 +126,9 @@ Keep your existing username and key always securely saved somewhere because its 
 <details>
 <summary><strong>How do I back up or move my data?</strong></summary>
 
-Open **Settings → Backup and restore**. Back up settings and custom artwork, statistics, Game Focus, Local Board and Career progress, Pattern Search databases, and game files saved in SWHub’s folders. Choose one section, any combination, or all sections in one ZIP.
+Open **Settings → Backup and restore**. Back up settings and custom artwork, statistics, Game Focus, Local Tsumego Collections with their solved progress, Local Board and Career progress, Pattern Search databases, and game files saved in SWHub’s folders. Choose one section, any combination, or all sections in one ZIP.
 
-**Restore from file** lets you choose which sections to restore from a SWHub backup ZIP. Restore replaces selected settings, progress and the Game Focus library. It adds Pattern Search databases and game files alongside your existing files. Close Game Focus before restoring it and close Pattern Search before backing up or restoring its databases.
+**Restore from file** lets you choose which sections to restore from a SWHub backup ZIP. Restore replaces selected settings, progress, and the Game Focus or Local Tsumego library if selected. It adds Pattern Search databases and game files alongside your existing files. Close Game Focus before restoring it and close Pattern Search before backing up or restoring its databases.
 
 If you have an older standalone Statistics database or Game Focus ZIP, import it in v0.2.18 and back up that section as a new SWHub ZIP before updating.
 

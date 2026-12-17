@@ -1,8 +1,7 @@
 KataGo engine
 
-SWHub Auto Setup downloads and runs official KataGo v1.18.x binaries. On macOS,
-it may instead clone and build the pinned KataGo v1.18.1 source. The following
-notice is retained from the v1.18.1 and v1.18.2 releases.
+SWHub Auto Setup downloads and runs official KataGo binaries. The fallback catalog and
+source-build instructions use v1.19.0. The following notice accompanies KataGo.
 
 The code in the KataGo repository currently relies on several other libraries,
 parts of libraries, or external files: clblast, composable_kernel_fmha,
