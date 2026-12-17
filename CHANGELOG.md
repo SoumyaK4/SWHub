@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.2.20
+
+- Use KataGo 1.19.0 with desktop Auto Setup and the Colab and Modal notebooks. Tap the running desktop or remote engine indicator to see its version and loaded models.
+- Read 3.5- and 4.5-point komi correctly from Fox SGF archives in review and Game Focus.
+- Choose Vietnamese (Tiếng Việt) for the app interface in Settings → Language.
+- Fix Linux AppImage startup on systems where the graphics driver needs a newer C++ runtime.
+  - Show update offers and post-update release notes when the Linux AppImage opens in a focused window.
+- Choose All sizes in Confirm Moves to require two taps even on small or cropped puzzle boards.
+- Add multiple images per stone colour to the Custom board theme. Each intersection keeps its chosen variant as you navigate a game, and Settings backups include the images.
+- Android Local KataGo offers stock KataGo 1.19.0 for CPU and OpenCL. The stock GPU engine uses FP32 for accuracy. Choose **Repair or update downloads** to test the new engines on an existing installation.
+  - Android Local KataGo installs board analysis first. Choose **Download and test HumanSL** to add rank-based features. The Medium model download is 11.1 MB smaller.
+  - Keep Android Local KataGo tests running when model loading uses some of the memory reserved at startup. Show the reason when a memory or temperature limit stops the engine.
+  - Limit Android Local KataGo to one search thread at a battery temperature of 43°C and stop it at 45°C. Android’s thermal status can trigger these limits sooner.
+  - Test Android Local KataGo on opening, middle-game, and late-game positions within a ten-minute deadline. Successful tests remove unused downloads and keep the files needed by saved models.
+  - Use one search thread and a smaller cache on Android phones with up to 4 GiB of RAM. Startup checks available memory so phones with less total RAM can qualify.
+  - Test Android board, HumanSL, and queued analysis separately. Smallest CPU board analysis can start with 768 MiB available. Show remaining setup time and measured estimates for analyzing 200 moves with different options.
+  - Put KataGo’s graph above the board and analysis panels below it in narrow windows. Use the button at the top right of the graph to switch to horizontal win-rate and score-lead bars.
+  - Collapse the KataGo graph area when all three graphs are off. Keep the graph buttons visible and give the other panels the extra space.
+- Show the left comparison board settings only when KataGo displays the left sidebar.
+- Choose Numbers only under Spoken coordinates in Camera vs KataGo setup. It reads the column first from the bottom-left corner, so D16 is spoken as “four, sixteen.”
+- Scan local Android videos faster in Video to SGF and use the decoded frame times so repeated samples do not confirm moves twice.
+  - Set the game result while Video to SGF is paused. It stays in the recording checkpoint and exported SGF.
+- Show saved move comments when stepping through OGS records, and hide the clock in untimed OGS rooms and Simuls boards.
+- Reconnect to OGS, KGS, Pandanet, Tygem and FoxWQ when you open the server with a saved sign-in. Use Logout to pause automatic sign-in until you sign in again.
+- Cancel eligible OGS games during the opening. Display canceled OGS games and void KGS and Tygem games as No result, and recognize Pandanet opening forfeits.
+- Hand off control, share variations, jump to positions from chat and download SGF in OGS reviews. See and edit saved position clocks and replay free-handicap openings with the correct colors.
+- Open live professional FoxWQ games from Tools → Pro Records. When a record carries a live room link, choose Watch live to go straight to that game after signing in.
+- Import SGF files or whole folders in Tools → More → Local Tsumego Collections. Browse nested sections, remove individual puzzles, and resume with saved completion rings. Back up or restore the library and its solved progress from Settings.
+- Enable Offer mistake practice on SGF load in KataGo’s Analysis Options. After loading an SGF, choose which side to practise or skip the drill. The drill opens after analysis and revisits the biggest mistakes. Rank Guide scores against the selected rank band, and KataGo evaluates legal guesses without a usable score. Game Focus runs its quiz offline with saved rank guidance.
+- Use more of the screen for the Guess the Next Move board in KataGo, Local Board, and Game Focus. Revisit answered guesses, open the performance report mid-session, and retry positions while keeping the original score.
+- Keep SGF Tools readable with the game tree open in Local Board. The tree keeps the selected move in view when you resize the window.
+- Keep Root labels readable in game trees and show radar chart labels such as Consistency on one line.
+- Clean up notes in the downloadable Joseki dictionary. Match old diagram references and relabeled moves to the correct board points.
+
 ## 0.2.19
 
 - Improved performance
