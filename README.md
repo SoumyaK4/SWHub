@@ -198,6 +198,6 @@ Diabolical (9) — 162073, 162078, 162081–162082, 162084, 162099–162100, 162
 
 ## License
 
-SWHub is proprietary software, it is not open source. Just me being petty so people with their AI pets have to spend more moni doing anything. The [SWHub Non-Commercial Proprietary License](LICENSE.md) prohibits unauthorized commercial use, monetization, modification, builds and redistribution. [Third-party components](./Docs/Licenses) retain their own terms.
+SWHub is proprietary software, it is not open source, because there are sensitive things that could be misused by malicious actors. The [SWHub Non-Commercial Proprietary License](LICENSE.md) prohibits unauthorized commercial use, monetization, modification, builds and redistribution. [Third-party components](./Docs/Licenses) retain their own terms.
 
 Get official copies from SoumyaK4 or the [official releases](https://github.com/SoumyaK4/SWHub/releases). Third-party mirrors, stores and re-uploads are not authorized. SWHub source code is not included in the public distribution or licensed for use.

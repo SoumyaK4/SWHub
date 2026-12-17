@@ -9,4 +9,4 @@ StartupNotify=true
 StartupWMClass=io.github.soumyak4.SWHub
 Categories=Game;BoardGame;
 MimeType=application/x-go-sgf;application/x-sgf;text/x-sgf;
-Keywords=Go;Igo;Baduk;Weiqi;SGF;Tsumego;KataGo;Chess;FoxWQ;Tygem;Pandanet;KGS;OGS;
+Keywords=Igo;Weiqi;Baduk;KataGo;Chess;SGF;Tsumego;FoxWQ;Tygem;Pandanet;KGS;OGS;Go;

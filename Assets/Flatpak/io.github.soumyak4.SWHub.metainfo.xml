@@ -11,10 +11,14 @@
   </developer>
   <description>
     <p>
-      Study Go, also known as Baduk or Weiqi, with a local board and a library of game records. Practise tsumego, review games with KataGo and find positions with pattern search.
+      SWHub is an app for Go, also known as Baduk or Weiqi, built to track your progress and help you improve your gameplay.
     </p>
     <p>
-      Play and review games on OGS, KGS, IGS/Pandanet, FoxWQ and TygemGo, or browse indexed lectures and jump to matching board positions. 
+      Work through a library of puzzles or analyse games with KataGo.
+      Use a board position to find matching games and lectures.
+    </p>
+    <p>
+      Follow professional games or play and review matches on OGS, KGS, IGS/Pandanet, FoxWQ and TygemGo.
     </p>
   </description>
   <launchable type="desktop-id">io.github.soumyak4.SWHub.desktop</launchable>
@@ -22,23 +26,58 @@
     <binary>swhub</binary>
     <mediatype>application/x-go-sgf</mediatype>
   </provides>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+  <recommends>
+    <display_length compare="ge">360</display_length>
+  </recommends>
   <url type="homepage">https://github.com/SoumyaK4/SWHub</url>
   <url type="bugtracker">https://github.com/SoumyaK4/SWHub/issues</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#D5E6C8</color>
+    <color type="primary" scheme_preference="dark">#223629</color>
+  </branding>
   <screenshots>
     <screenshot type="default">
       <caption>Practise Go puzzles</caption>
-      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/ed29b9b209ce0573b75d9dffa7d098d30bdcbe1d/Images/Screenshots/Puzzles.png</image>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/5aace44d72d6c48567e7e0c143a0918522b4b2c5/Images/Screenshots/Puzzles.png</image>
     </screenshot>
     <screenshot>
       <caption>Open the study and analysis tools</caption>
-      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/ed29b9b209ce0573b75d9dffa7d098d30bdcbe1d/Images/Screenshots/Tools.png</image>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/5aace44d72d6c48567e7e0c143a0918522b4b2c5/Images/Screenshots/Tools.png</image>
     </screenshot>
     <screenshot>
       <caption>Choose where to play</caption>
-      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/ed29b9b209ce0573b75d9dffa7d098d30bdcbe1d/Images/Screenshots/Play.png</image>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/5aace44d72d6c48567e7e0c143a0918522b4b2c5/Images/Screenshots/Play.png</image>
     </screenshot>
   </screenshots>
   <releases>
+    <release version="0.2.20" date="2026-12-18">
+      <description>
+        <ul>
+          <li>Updated KataGo to 1.19.0 with desktop Auto Setup and the Colab and Modal notebooks. Select the running engine indicator to see its version and loaded models.</li>
+          <li>In narrow KataGo windows, see the graph above the board and the analysis panels below it. Switch to horizontal win-rate and score-lead bars from the graph. The graph area collapses when all three graphs are off, and comparison board settings appear when the left sidebar is visible.</li>
+          <li>Added Vietnamese Language. As usual the translation were done by LLM so feel free to let me know if there are any issues.</li>
+          <li>Choose All sizes in Confirm Moves to require two taps even on small or cropped puzzle boards.</li>
+          <li>Add multiple images per stone color to the Custom board theme. Each intersection keeps its selected image as you navigate a game. Settings backups include the images.</li>
+          <li>Import SGF files or folders into Tools → More → Local Tsumego Collections. Browse nested sections, remove individual puzzles, and back up or restore the library and its solved progress. This is still experimental, so let me know if you encounter any issues or want other functionalities here.</li>
+          <li>Enable Offer mistake practice on SGF load in KataGo’s Analysis Options. Choose a side when loading a game and revisit its biggest mistakes after analysis. Rank Guide scores guesses against the selected rank band. Game Focus uses saved rank guidance offline.</li>
+          <li>Fixed Guess the Next Move UI in KataGo, Local Board, and Game Focus. Revisit answered guesses, open the performance report mid-session, and retry positions while keeping your original score.</li>
+          <li>Open a server with a saved sign-in to reconnect automatically on OGS, KGS, Pandanet, Tygem, and FoxWQ. Logging out pauses automatic sign-in until you sign in again.</li>
+          <li>Open live professional FoxWQ games from Tools → Pro Records when a record offers Watch live. Review and Game Focus also read 3.5- and 4.5-point komi correctly from Fox SGF archives.</li>
+          <li>Step through saved move comments in OGS records and hide the clock in untimed rooms and Simuls boards.</li>
+          <li>Hand off control, share variations, jump to positions from chat, and download SGF in OGS reviews. See and edit saved position clocks and replay free-handicap openings with the correct colors.</li>
+          <li>Cancel eligible OGS games during the opening. Canceled OGS games and void KGS and Tygem games display as No result. Pandanet opening forfeits are recognized.</li>
+          <li>Choose Numbers only under Spoken coordinates in Camera vs KataGo. Coordinates are read column first from the bottom-left corner, so D16 is spoken as “four, sixteen.”</li>
+          <li>Set the game result while Video to SGF is paused. The result is saved in the recording checkpoint and exported SGF.</li>
+          <li>Read cleaner notes in the downloadable Joseki dictionary, with old diagram references and relabeled moves matched to the right board points.</li>
+        </ul>
+      </description>
+      <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.20</url>
+    </release>
     <release version="0.2.19" date="2026-12-08">
       <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.19</url>
     </release>
