@@ -36,6 +36,7 @@
   </recommends>
   <url type="homepage">https://github.com/SoumyaK4/SWHub</url>
   <url type="bugtracker">https://github.com/SoumyaK4/SWHub/issues</url>
+  <url type="donation">https://buymeacoffee.com/soumyak4</url>
   <branding>
     <color type="primary" scheme_preference="light">#D5E6C8</color>
     <color type="primary" scheme_preference="dark">#223629</color>
