@@ -1,5 +1,53 @@
 # Changelog
 
+## 2026.12.22
+
+- Statistics opens older grading and endgame exam history without losing results or stopping on an unknown exam label.
+- Sync checks review schedules before merging so malformed entries cannot clear your scheduled reviews.
+- Update puzzle data and restart to find previously missed positions in puzzle searches.
+- Video to SGF is less likely to count a blurred stone twice when the camera loses the grid.
+- KGS Watch updates names and ranks when a player is replaced. Buddy, fan and censored lists now change only after KGS confirms the request.
+- On narrow screens, Lectures keeps title search visible and lets you expand filters below it or above the pattern board. Open the mode and placement row below the board to adjust matching options.
+- Pattern Search leaves incompatible older databases and search snapshots unchanged. Keep the originals and import your SGF files into a new database.
+- Fox downloads public images and profiles again as you use them.
+- On Mac, SWHub copies a previously adopted sandbox library to the standard folders and preserves the originals.
+- SWHub removes unused review fields while keeping your active SRS schedule. To carry an older progress backup forward, restore it in this version and export a new ZIP. Back up your current progress first.
+- On desktop, Video to SGF keeps the sharing page in focus for cropping when the browser supports it.
+- The Windows portable EXE is larger to download but takes less time to unpack on each launch.
+- SWHub skips a duplicate check for saved sign-ins at startup. On Windows, it checks again if the first read returns nothing.
+- KataGo prepares large records in the background. Opening another game during Save keeps the two games’ save paths separate.
+- Local Board reuses unchanged study data as you navigate. Large variation trees draw only nearby moves and connecting lines in the study and analysis views.
+- Game Focus loads cards as you scroll. Select All still covers every matching game. Reloading the database clears the selection, and SWHub checks the selected games again before analysis or deletion.
+- Variant clocks and Joseki countdowns update independently of the board. Tygem and KGS combine bursts of player and room updates for display.
+- The Linux AppImage skips repeated desktop setup and respects your default SGF app.
+- On Windows, SWHub queues SGFs while starting and warns you if the running window does not confirm a request. Check that window before trying again.
+- Android saves Career SGFs and opens selected Pattern Search database files in the background.
+- SWHub starts with your selected voice and stone sounds. Other sound sets load when you choose them.
+- SWHub uses less memory when checking downloaded lectures. Pattern search keeps its index ready for up to a minute after you leave and releases it sooner if memory runs low.
+- If Puzzles asks for a fresh download after updating, download the current puzzle data to continue with your saved progress and favourites.
+- Download the current SQLite dictionary if Joseki asks for data again. If you still use the old sandboxed Mac app, open the v0.2.20 DMG once before updating to carry over your library.
+- The updater uses calendar versions for new releases and can still show the December notes after an upgrade from `0.2.20`.
+- Android Local KataGo tests experimental Qualcomm NPU acceleration for all four analysis models on compatible Snapdragon devices. Setup runs until eligible profiles finish testing or you cancel.
+- Create, rename and switch between Android Local KataGo profiles. Each profile saves its own downloads. Its board and HumanSL cards show average visits per second and time per 19×19 position, with and without ownership. Deleting a profile removes its files. An existing installation appears as Default.
+- Fix Android Local KataGo dropping requests during HumanSL rank analysis.
+- Make the Android KataGo drawer easier to reach with larger, centered items in compact layouts. Compact KataGo uses a scrollable Analysis Options dialog, marks Display options with **K**, and remembers the selected graph view.
+- Open SWHub once on Android, then long-press its icon in a supported launcher to jump straight to Puzzles, Tools, Play, or Lectures.
+- Download a smaller Linux AppImage. Lectures use system WebKitGTK for in-app playback and open in your browser when it is unavailable.
+- Closing SWHub on desktop stops local KataGo analysis, contribution, setup and board capture helpers.
+- Use the current SWHub releases link in the app licence and the SWHub name for Linux AppImage desktop integration.
+- Open a live webcam in Camera vs KataGo and Video to SGF on Flatpak through the desktop camera permission prompt.
+- Choose **Autoplay** from the three-dot menu in compact Pro Records and in live or past Go games on OGS, KGS, Pandanet/IGS, FoxWQ, and Tygem. Replay advances one recorded move per second.
+- Record the other player’s pass in Video to SGF when clear frames show two consecutive placements of the same color.
+- Fix Flatpak lecture playback freezing on incomplete system font-cache entries. Stop stalled playback after 30 seconds and offer to open the video in a browser. Release the lecture player when its dialog or the SWHub window closes.
+- Use Invite to play on FoxWQ profiles to send a direct invitation. Challenge opens the rules editor.
+  - Explain weekly and monthly FoxWQ Ring support limits when Fox refuses a wager. Automatically decline new standard FoxWQ challenges during active play.
+  - Enforce FoxWQ’s rank limits for 19×19 automatch. Continue a game from another device when FoxWQ offers to switch it. SWHub closes the game view and shows a notice on the previous device.
+  - Show FoxWQ’s move-quality labels, such as Brilliant Move and Blunder, for the selected move or diagram in Broadcast and Championship rooms.
+  - Start both FoxWQ Flying Knife Arena queues from their cards. Open Ring Match directly from Fox’s reply and see the Scythe Brawl entry amount and ticket fee separately.
+  - Remove the retired Quiz room, invitations and betting from FoxWQ.
+- KataGo’s Top and Ranks overlays include the next recorded move when its evaluation or rank data is available. This works with local and remote engines, including Android Local KataGo.
+  - Choose **Focus move** in KataGo’s Analysis Options to give a legal move extra search without playing it. Focus clears when you leave the position.
+
 ## 0.2.20
 
 - Use KataGo 1.19.0 with desktop Auto Setup and the Colab and Modal notebooks. Tap the running desktop or remote engine indicator to see its version and loaded models.
