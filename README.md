@@ -39,15 +39,43 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
   <tr>
     <td align="center" width="33%">
       <a href="./Images/Screenshots/Puzzles.gif"><img alt="SWHub Puzzles screen" src="./Images/Screenshots/Puzzles.gif" width="100%"></a><br>
-      <strong>Puzzles</strong><br><sub>Reading practice and training modes</sub>
+      <strong>Puzzles Page</strong><br><sub>Reading practice and training modes</sub>
     </td>
     <td align="center" width="33%">
       <a href="./Images/Screenshots/Tools.gif"><img alt="SWHub Tools screen" src="./Images/Screenshots/Tools.gif" width="100%"></a><br>
-      <strong>Tools</strong><br><sub>Analysis, review and study</sub>
+      <strong>Tools Page</strong><br><sub>Analysis, review and study</sub>
     </td>
     <td align="center" width="33%">
       <a href="./Images/Screenshots/Play.gif"><img alt="SWHub Play screen" src="./Images/Screenshots/Play.gif" width="100%"></a><br>
-      <strong>Play & Lectures</strong><br><sub>Online games etc.</sub>
+      <strong>Play & Lectures Page</strong><br><sub>Online games etc.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./Images/Screenshots/Puzzles.png"><img alt="SWHub Puzzles screen" src="./Images/Screenshots/Puzzles.png" width="100%"></a><br>
+      <strong>Puzzles</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="./Images/Screenshots/Tools.png"><img alt="SWHub Tools screen" src="./Images/Screenshots/Tools.png" width="100%"></a><br>
+      <strong>Tools</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="./Images/Screenshots/Play.png"><img alt="SWHub Play screen" src="./Images/Screenshots/Play.png" width="100%"></a><br>
+      <strong>Online Play</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./Images/Screenshots/FAQ.png"><img alt="SWHub FAQ screen" src="./Images/Screenshots/FAQ.png" width="100%"></a><br>
+      <strong>FAQ</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="./Images/Screenshots/Lectures.png"><img alt="SWHub Play screen" src="./Images/Screenshots/Lectures.png" width="100%"></a><br>
+      <strong>Lectures</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="./Images/Screenshots/Settings.png"><img alt="SWHub Settings screen" src="./Images/Screenshots/Settings.png" width="100%"></a><br>
+      <strong>Settings</strong>
     </td>
   </tr>
 </table>
@@ -80,11 +108,35 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 3. **Set up KataGo when you need it.** Use desktop Auto Setup, Android Local KataGo, or a remote engine. Career and Subjects need both regular KataGo and HumanSL. The [cloud notebooks below](#free-cloud-katago) offer another way to get started.
 4. **Find help inside the app.** Open **Settings → FAQ** or the **?** button for detailed feature guides. On desktop, **F1** opens shortcut search and **F2** opens Settings. Other app shortcuts are opt-in.
 
-> **Android local KataGo is experimental.** Open **Settings → Local KataGo** to choose an analysis model, download and test it, then enable it. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. Board analysis installs first. Choose **Download and test HumanSL** to add rank-based features locally. The app tests these profiles separately. Smallest CPU board analysis can start with 768 MiB available. HumanSL, larger models, and GPU profiles require at least 1 GiB available at launch. Setup tests three positions from a 19×19 game and has a ten-minute deadline. Phones with up to 4 GiB of RAM use one search thread. From SWHub 0.2.20, **Repair or update downloads** offers KataGo 1.19.0 for stock CPU and FP32 OpenCL. Available backends depend on your phone and the published downloads. Remote engines remain available.
+> **First-time downloads and searches can take a while.** Puzzles, Joseki, Lectures and Pattern Search may feel slower after fresh downloads/updates and the first few times you use them. Things should speed up as SWHub reuses data it has already prepared.
 
-Requires Windows 10 1809+, macOS 11+ or Android 7+. The Linux AppImage includes WebKitGTK and the GStreamer plugins used for Lectures playback.
+> **Android local KataGo is experimental.** Open **Settings → Local KataGo**, create or open a profile, then download and test an analysis model. Turn on **Use this profile** after it passes. Each profile stores its own downloads and results. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. Board analysis installs first. Choose **Download and test HumanSL** to add rank-based features locally. Smallest CPU board analysis can start with 768 MiB available. HumanSL, larger models, and GPU profiles require at least 1 GiB available at launch. Setup tests three positions from a 19×19 game. Phones with up to 4 GiB of RAM use one search thread. **Repair or update downloads** offers KataGo 1.19.0 for stock CPU and FP32 OpenCL. Available backends depend on your phone and the published downloads. Remote engines remain available.
+> On compatible Snapdragon devices, setup also tests the experimental Qualcomm NPU engines with the analysis model you choose. Converted models can give different results from the original weights.
+
+Requires Windows 10 1809+, macOS 11+ or Android 7+.
 
 On Linux, unlock your desktop keyring before opening SWHub. Saved server passwords use device secure storage and are not included in app backups.
+
+<details>
+<summary>Enable in-app Lectures playback on the Linux AppImage</summary>
+
+Install WebKitGTK 4.1 and the GStreamer playback plugins, then restart SWHub. The Flatpak supplies these through its runtime.
+
+**Ubuntu and Debian**
+
+```bash
+sudo apt install libwebkit2gtk-4.1-0 gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-libav
+```
+
+**Arch Linux**
+
+```bash
+sudo pacman -S webkit2gtk-4.1 gst-plugins-good gst-plugins-bad gst-libav
+```
+
+On other distributions, use the equivalent WebKitGTK **4.1** and GStreamer packages from your package manager. If a video still stalls or restricts embedded playback, use **Open in browser** or **Open on YouTube** in the player.
+
+</details>
 
 ## Free Cloud KataGo
 
@@ -134,7 +186,11 @@ If you have an older standalone Statistics database or Game Focus ZIP, import it
 
 Keep backups private because a statistics backup can contain your leaderboard sync key. Saved passwords and device-specific engine setup stay on the original device. Downloadable content can be reinstalled, and files saved outside SWHub’s folders need their own copies.
 
-When upgrading from v0.2.12 or earlier to v0.2.14 or later, install and open v0.2.13 and let saved-data preparation finish. Later versions check existing installations before opening their data. Fresh installations can install the latest version directly.
+**Upgrading an older installation to 2027?** Back up and open 2026.12.22 on it first, even if the updater offers a newer release. Check your statistics and exam history, update puzzle data and restart. Export a fresh backup and keep the original. A cloud sync cannot move files on another device.
+
+On Android, open 2026.12.22 once to move an older single local KataGo installation into a profile. Check that the engine starts before upgrading again.
+
+If you still use the older sandboxed Mac app, first install and open the v0.2.20 DMG to carry over your library. Then open 2026.12.22 to copy that library to the standard Mac folders. Keep the original files until you have checked your progress and saved games. Fresh installations can install the latest version directly.
 
 </details>
 
@@ -172,6 +228,8 @@ Keep SWHub up to date on every participant's device for compatible results, shar
 Use **Settings → FAQ** for feature guides and mouse gestures, and **Settings → Keyboard shortcuts** for bindings. **F1** opens shortcut search and **F2** opens Settings on desktop. Mouse-wheel navigations work independently of enabled keyboard bindings where supported.
 
 SWHub checks for updates on every app launch. You can read release notes before downloading or use the [releases page](https://github.com/SoumyaK4/SWHub/releases) to update manually. Installation uses your platform's normal confirmation or replacement flow.
+
+If Puzzles asks for a fresh download after an update, download the puzzle data again to continue with your saved progress.
 
 </details>
 
