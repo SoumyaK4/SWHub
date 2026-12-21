@@ -11,14 +11,13 @@
   </developer>
   <description>
     <p>
-      SWHub is an app for Go, also known as Baduk or Weiqi, built to track your progress and help you improve your gameplay.
+      Improve at Go (also known as Baduk or Weiqi) with timed puzzles, grading and endgame exams, and your own tsumego collections. Revisit mistakes with spaced repetition and sync your training statistics.
     </p>
     <p>
-      Work through a library of puzzles or analyse games with KataGo.
-      Use a board position to find matching games and lectures.
+      Analyse games with local or remote KataGo and practise key positions offline in Game Focus. Edit SGF files or record games from video. Explore joseki, replay professional games and find a board position in both game records and video lectures.
     </p>
     <p>
-      Follow professional games or play and review matches on OGS, KGS, IGS/Pandanet, FoxWQ and TygemGo.
+      Play on OGS, KGS, IGS/Pandanet, FoxWQ and Tygem. Climb the Career Mode ladder, try Go variants, race through puzzle battles, join a teaching room or contribute to KataGo training.
     </p>
   </description>
   <launchable type="desktop-id">io.github.soumyak4.SWHub.desktop</launchable>
@@ -43,19 +42,47 @@
   </branding>
   <screenshots>
     <screenshot type="default">
-      <caption>Practise Go puzzles</caption>
-      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/5aace44d72d6c48567e7e0c143a0918522b4b2c5/Images/Screenshots/Puzzles.png</image>
+      <caption>Explore different exam and fun puzzle modes, check stats &amp; leaderboards or practise spaced review</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/34b576e8b84733bf28cfcf95fa13f2fa9fb40bd4/Images/Screenshots/Puzzles.png</image>
     </screenshot>
     <screenshot>
-      <caption>Open the study and analysis tools</caption>
-      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/5aace44d72d6c48567e7e0c143a0918522b4b2c5/Images/Screenshots/Tools.png</image>
+      <caption>Open KataGo analysis, Game Focus or pattern search</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/34b576e8b84733bf28cfcf95fa13f2fa9fb40bd4/Images/Screenshots/Tools.png</image>
     </screenshot>
     <screenshot>
-      <caption>Choose where to play</caption>
-      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/5aace44d72d6c48567e7e0c143a0918522b4b2c5/Images/Screenshots/Play.png</image>
+      <caption>Choose an online Go server or play against KataGo in Career Mode</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/34b576e8b84733bf28cfcf95fa13f2fa9fb40bd4/Images/Screenshots/Play.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Find and watch Go lectures by title, topic, rank, channel or patterns</caption>
+      <image>https://raw.githubusercontent.com/SoumyaK4/SWHub/34b576e8b84733bf28cfcf95fa13f2fa9fb40bd4/Images/Screenshots/Lectures.png</image>
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2026.12.22" date="2026-12-22">
+      <description>
+        <p>Back up each existing installation and open this version before upgrading to 2027. Check your statistics and exam history, update puzzle data and restart SWHub. Export a fresh backup and keep the original.</p>
+        <ul>
+          <li>Choose Focus move in KataGo’s Analysis Options to give a legal move extra analysis without playing it. Focus clears when you leave the position.</li>
+          <li>KataGo’s Top and Ranks overlays show the next recorded move when its evaluation or rank data is available.</li>
+          <li>KataGo prepares large records in the background. Local Board draws only nearby moves and branches as you navigate long variation trees.</li>
+          <li>Game Focus loads cards as you scroll. Select All still covers every matching game.</li>
+          <li>Choose Autoplay from the three-dot menu in compact width Pro Records or live and past games on OGS, KGS, Pandanet/IGS, FoxWQ and Tygem. Replay advances one recorded move per second.</li>
+          <li>Video to SGF records a pass when clear frames show two consecutive moves of the same colour. It is less likely to count a blurred stone twice.</li>
+          <li>Update puzzle data and restart to find positions that search previously missed. Your progress and favourites carry over.</li>
+          <li>Statistics opens older grading and endgame exam results. Sync checks review schedules before merging to protect your scheduled reviews.</li>
+          <li>Fixed in-app lecture playback on Flatpak. If a video fails to start or stalls for 30 seconds, you can open it in your browser.</li>
+          <li>Lectures keeps title search visible on narrow screens and uses less memory when checking downloads.</li>
+          <li>On FoxWQ profiles, Invite to play sends a direct invitation and Challenge opens the rules editor. You can resume a game on another device when FoxWQ offers to switch.</li>
+          <li>Start either FoxWQ Flying Knife Arena queue from its card and open Ring Match directly from Fox’s reply.</li>
+          <li>FoxWQ Broadcast and Championship rooms show move labels such as Brilliant Move and Blunder. KGS Watch updates names and ranks after player substitutions.</li>
+          <li>SWHub loads only your selected voice and stone sounds at startup. Other sound sets load when you choose them.</li>
+          <li>Closing SWHub stops local KataGo analysis, contribution, setup and board capture helpers.</li>
+          <li>Improved overall performance and stability.</li>
+        </ul>
+      </description>
+      <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v2026.12.22</url>
+    </release>
     <release version="0.2.20" date="2026-12-18">
       <description>
         <ul>
