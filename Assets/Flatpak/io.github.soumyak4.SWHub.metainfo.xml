@@ -11,13 +11,21 @@
   </developer>
   <description>
     <p>
-      Improve at Go (also known as Baduk or Weiqi) with timed puzzles, grading and endgame exams, and your own tsumego collections. Revisit mistakes with spaced repetition and sync your training statistics.
+      Improve your Go (also known as Baduk or Weiqi) with puzzles and spaced repetition.
+      Analyse games with KataGo, search for patterns, watch lectures, and play online or against the computer.
     </p>
     <p>
-      Analyse games with local or remote KataGo and practise key positions offline in Game Focus. Edit SGF files or record games from video. Explore joseki, replay professional games and find a board position in both game records and video lectures.
+      Download puzzles for offline practice and browse them by difficulty, topic or category.
+      Take grading and endgame exams, import your own tsumego collections, and review past mistakes on a spaced repetition schedule.
     </p>
     <p>
-      Play on OGS, KGS, IGS/Pandanet, FoxWQ and Tygem. Climb the Career Mode ladder, try Go variants, race through puzzle battles, join a teaching room or contribute to KataGo training.
+      Analyse games with local or remote KataGo and practise key positions offline in Game Focus.
+      Edit SGF files or turn game videos into SGF records. Explore joseki or fuseki, replay professional games, and find matching board positions in game records and video lectures.
+    </p>
+    <p>
+      Play on OGS, KGS, Pandanet (IGS), FoxWQ, and Tygem, or climb the Career Mode ladder against KataGo.
+      Try Go variants, race through puzzle battles, join a
+      teaching room, or contribute to KataGo training.
     </p>
   </description>
   <launchable type="desktop-id">io.github.soumyak4.SWHub.desktop</launchable>
@@ -63,22 +71,13 @@
       <description>
         <p>Back up each existing installation and open this version before upgrading to 2027. Check your statistics and exam history, update puzzle data and restart SWHub. Export a fresh backup and keep the original.</p>
         <ul>
-          <li>Choose Focus move in KataGo’s Analysis Options to give a legal move extra analysis without playing it. Focus clears when you leave the position.</li>
-          <li>KataGo’s Top and Ranks overlays show the next recorded move when its evaluation or rank data is available.</li>
-          <li>KataGo prepares large records in the background. Local Board draws only nearby moves and branches as you navigate long variation trees.</li>
-          <li>Game Focus loads cards as you scroll. Select All still covers every matching game.</li>
-          <li>Choose Autoplay from the three-dot menu in compact width Pro Records or live and past games on OGS, KGS, Pandanet/IGS, FoxWQ and Tygem. Replay advances one recorded move per second.</li>
-          <li>Video to SGF records a pass when clear frames show two consecutive moves of the same colour. It is less likely to count a blurred stone twice.</li>
-          <li>Update puzzle data and restart to find positions that search previously missed. Your progress and favourites carry over.</li>
-          <li>Statistics opens older grading and endgame exam results. Sync checks review schedules before merging to protect your scheduled reviews.</li>
-          <li>Fixed in-app lecture playback on Flatpak. If a video fails to start or stalls for 30 seconds, you can open it in your browser.</li>
-          <li>Lectures keeps title search visible on narrow screens and uses less memory when checking downloads.</li>
-          <li>On FoxWQ profiles, Invite to play sends a direct invitation and Challenge opens the rules editor. You can resume a game on another device when FoxWQ offers to switch.</li>
-          <li>Start either FoxWQ Flying Knife Arena queue from its card and open Ring Match directly from Fox’s reply.</li>
-          <li>FoxWQ Broadcast and Championship rooms show move labels such as Brilliant Move and Blunder. KGS Watch updates names and ranks after player substitutions.</li>
-          <li>SWHub loads only your selected voice and stone sounds at startup. Other sound sets load when you choose them.</li>
-          <li>Closing SWHub stops local KataGo analysis, contribution, setup and board capture helpers.</li>
-          <li>Improved overall performance and stability.</li>
+          <li>Give a candidate move extra KataGo analysis with Focus move. The Top and Ranks overlays include the next recorded move when its evaluation or rank is available.</li>
+          <li>KataGo prepares large records in the background, Local Board handles long variation trees more smoothly, and Game Focus loads cards as you scroll.</li>
+          <li>Open older grading and endgame exam results in Statistics. Sync now checks review schedules before merging.</li>
+          <li>Use Autoplay in compact Pro Records and in live or past games on OGS, KGS, Pandanet, FoxWQ and Tygem.</li>
+          <li>Video to SGF records a pass when clear frames show two consecutive moves by the same player and is less likely to count a blurred stone twice.</li>
+          <li>Watch lectures in Flatpak with a browser fallback if playback fails or stalls. Title search stays visible on narrow screens.</li>
+          <li>Send direct invitations from FoxWQ profiles and see move-quality labels in Broadcast and Championship rooms.</li>
         </ul>
       </description>
       <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v2026.12.22</url>
@@ -86,27 +85,27 @@
     <release version="0.2.20" date="2026-12-18">
       <description>
         <ul>
-          <li>Updated KataGo to 1.19.0 with desktop Auto Setup and the Colab and Modal notebooks. Select the running engine indicator to see its version and loaded models.</li>
-          <li>In narrow KataGo windows, see the graph above the board and the analysis panels below it. Switch to horizontal win-rate and score-lead bars from the graph. The graph area collapses when all three graphs are off, and comparison board settings appear when the left sidebar is visible.</li>
-          <li>Added Vietnamese Language. As usual the translation were done by LLM so feel free to let me know if there are any issues.</li>
-          <li>Choose All sizes in Confirm Moves to require two taps even on small or cropped puzzle boards.</li>
-          <li>Add multiple images per stone color to the Custom board theme. Each intersection keeps its selected image as you navigate a game. Settings backups include the images.</li>
-          <li>Import SGF files or folders into Tools → More → Local Tsumego Collections. Browse nested sections, remove individual puzzles, and back up or restore the library and its solved progress. This is still experimental, so let me know if you encounter any issues or want other functionalities here.</li>
-          <li>Enable Offer mistake practice on SGF load in KataGo’s Analysis Options. Choose a side when loading a game and revisit its biggest mistakes after analysis. Rank Guide scores guesses against the selected rank band. Game Focus uses saved rank guidance offline.</li>
-          <li>Fixed Guess the Next Move UI in KataGo, Local Board, and Game Focus. Revisit answered guesses, open the performance report mid-session, and retry positions while keeping your original score.</li>
-          <li>Open a server with a saved sign-in to reconnect automatically on OGS, KGS, Pandanet, Tygem, and FoxWQ. Logging out pauses automatic sign-in until you sign in again.</li>
-          <li>Open live professional FoxWQ games from Tools → Pro Records when a record offers Watch live. Review and Game Focus also read 3.5- and 4.5-point komi correctly from Fox SGF archives.</li>
-          <li>Step through saved move comments in OGS records and hide the clock in untimed rooms and Simuls boards.</li>
-          <li>Hand off control, share variations, jump to positions from chat, and download SGF in OGS reviews. See and edit saved position clocks and replay free-handicap openings with the correct colors.</li>
-          <li>Cancel eligible OGS games during the opening. Canceled OGS games and void KGS and Tygem games display as No result. Pandanet opening forfeits are recognized.</li>
-          <li>Choose Numbers only under Spoken coordinates in Camera vs KataGo. Coordinates are read column first from the bottom-left corner, so D16 is spoken as “four, sixteen.”</li>
-          <li>Set the game result while Video to SGF is paused. The result is saved in the recording checkpoint and exported SGF.</li>
-          <li>Read cleaner notes in the downloadable Joseki dictionary, with old diagram references and relabeled moves matched to the right board points.</li>
+          <li>Desktop Auto Setup offers KataGo 1.19.0. In narrow analysis windows, the graph sits above the board.</li>
+          <li>Import SGF files and folders into Local Tsumego Collections. Browse nested sections and back up your solved progress.</li>
+          <li>Practise your biggest mistakes after analysing an SGF. In Guess the Next Move, revisit answered moves or retry positions while keeping your original score.</li>
+          <li>Reconnect automatically when opening OGS, KGS, Pandanet, FoxWQ or Tygem with a saved sign-in.</li>
+          <li>Hand off control, share variations and download SGFs in OGS reviews. Open live professional FoxWQ games from Pro Records when Watch live is available.</li>
+          <li>Require two taps on any board size with Confirm Moves and add multiple images per stone colour to a custom board theme.</li>
+          <li>Choose Vietnamese in Settings.</li>
         </ul>
       </description>
       <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.20</url>
     </release>
     <release version="0.2.19" date="2026-12-08">
+      <description>
+        <ul>
+          <li>Save and restore backup ZIPs in Flatpak, and open game records by dragging them into SWHub.</li>
+          <li>Step through large Local Board studies and OGS reviews more smoothly. Long exam histories and spaced repetition statistics load as you scroll.</li>
+          <li>Browse Pro Records by day, newest first. Pause loading and resume when you want to browse older games.</li>
+          <li>Export Game Focus drills as a ZIP with a separate SGF for each drill.</li>
+          <li>Choose Japanese or Korean in Settings.</li>
+        </ul>
+      </description>
       <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v0.2.19</url>
     </release>
   </releases>
