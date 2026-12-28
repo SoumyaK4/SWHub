@@ -37,15 +37,19 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 
 <table width="100%">
   <tr>
-    <td align="center" width="33%">
+    <td align="center">
       <a href="./Images/Screenshots/Puzzles.gif"><img alt="SWHub Puzzles screen" src="./Images/Screenshots/Puzzles.gif" width="100%"></a><br>
       <strong>Puzzles Page</strong><br><sub>Reading practice and training modes</sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center">
       <a href="./Images/Screenshots/Tools.gif"><img alt="SWHub Tools screen" src="./Images/Screenshots/Tools.gif" width="100%"></a><br>
       <strong>Tools Page</strong><br><sub>Analysis, review and study</sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center">
       <a href="./Images/Screenshots/Play.gif"><img alt="SWHub Play screen" src="./Images/Screenshots/Play.gif" width="100%"></a><br>
       <strong>Play & Lectures Page</strong><br><sub>Online games etc.</sub>
     </td>
