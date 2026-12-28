@@ -50,37 +50,7 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
       <strong>Play & Lectures Page</strong><br><sub>Online games etc.</sub>
     </td>
   </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="./Images/Screenshots/Puzzles.png"><img alt="SWHub Puzzles screen" src="./Images/Screenshots/Puzzles.png" width="100%"></a><br>
-      <strong>Puzzles</strong>
-    </td>
-    <td align="center" width="33%">
-      <a href="./Images/Screenshots/Tools.png"><img alt="SWHub Tools screen" src="./Images/Screenshots/Tools.png" width="100%"></a><br>
-      <strong>Tools</strong>
-    </td>
-    <td align="center" width="33%">
-      <a href="./Images/Screenshots/Play.png"><img alt="SWHub Play screen" src="./Images/Screenshots/Play.png" width="100%"></a><br>
-      <strong>Online Play</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="./Images/Screenshots/FAQ.png"><img alt="SWHub FAQ screen" src="./Images/Screenshots/FAQ.png" width="100%"></a><br>
-      <strong>FAQ</strong>
-    </td>
-    <td align="center" width="33%">
-      <a href="./Images/Screenshots/Lectures.png"><img alt="SWHub Play screen" src="./Images/Screenshots/Lectures.png" width="100%"></a><br>
-      <strong>Lectures</strong>
-    </td>
-    <td align="center" width="33%">
-      <a href="./Images/Screenshots/Settings.png"><img alt="SWHub Settings screen" src="./Images/Screenshots/Settings.png" width="100%"></a><br>
-      <strong>Settings</strong>
-    </td>
-  </tr>
 </table>
-
-<p align="center"><sub>Select a screenshot to view it at full size.</sub></p>
 
 ## Explore SWHub
 
@@ -88,7 +58,7 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 | --- | --- |
 | **Puzzles** | Practise collections and topics, take exams, revisit mistakes with spaced repetition, save favourites, or try Breakthrough and Subjects. |
 | **Tools** | Study on a local board, analyse with KataGo, practise drills in Game Focus, explore Joseki, search game patterns, browse Pro Records, record games from a camera, video or shared browser tab with Video to SGF, follow KataGo’s score as moves arrive, play against local or cloud KataGo on a physical board, or contribute to KataGo. The + menu links to related Tools. |
-| **Play** | Climb Career Mode, connect to OGS, KGS, Pandanet, FoxWQ or Tygem, join OGS Kibitz rooms, play up to six OGS games at once in desktop Simuls, explore Variant Server, race through Tsumego Battles, or share a Teaching Room. |
+| **Play** | Climb Career Mode, connect to OGS, KGS, Pandanet, FoxWQ or Tygem, join OGS Kibitz rooms, play up to six OGS games at once in desktop Simuls, host KGS simuls, explore Variant Server, race through Tsumego Battles, or share a Teaching Room. |
 | **Lectures** | Download BadukTube data, search titles or indexed board patterns offline, then watch matching video moments in the app or your browser. |
 | **Me** | Follow your progress, activity and personal bests, link playing profiles, and optionally sync training statistics. |
 
@@ -96,9 +66,9 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 
 - **Build your reading strength.** Grading and Endgame exams, Time Frenzy, adaptive Ranked Mode, custom exams and spaced repetition.
 - **Try a new challenge.** Breakthrough mixes Best move and Who is ahead with 60-second puzzles. Subjects offers eight categories with kyu/dan progression and HumanSL opponents.
-- **Learn from your games.** Use KataGo suggestions, rank-guided variations, score and win-rate graphs, and performance reports. Open OGS’s score graph after a match. Game Focus imports 19×19 games from files and supported servers, including Tygem, and offers offline reviews and drills.
+- **Learn from your games.** Use KataGo suggestions, rank-guided variations, score and win-rate graphs, and performance reports with estimated ranks through Pro, Top Pro and AI. Open OGS’s score graph after a match. Game Focus imports 19×19 games from files and supported servers, including Tygem, and offers offline reviews and drills.
 - **Make a study library.** Edit SGFs, practise key mistakes from an SGF in KataGo, or guess the next move in Local Board. Import SGF puzzles or folders in **Tools → + → Local Tsumego Collections**. Subfolders become sections you can practise on their own, with completion rings that track correct solves on this device. Browse downloadable Joseki or search your games with Kombilo. Scan board positions and convert numbered kifu photos to SGF.
-- **Play at your pace.** Career Mode offers HumanSL opponents, random styles and an 18K–9D ladder. Online servers retain their own rules and controls. On Android, you can enable turn notifications for OGS correspondence games.
+- **Play at your pace.** Career Mode offers HumanSL opponents, random styles and an 18K–9D ladder. Open Unranked to choose an opponent rank for One-Color Go, Blind Go or Feidao. In Survival Go, choose Live or Kill and a level that sets the starting position and opponent rank. Online servers retain their own rules and controls. On Android, you can enable turn notifications for OGS correspondence games.
 - **Settle into your own layout.** Phone, tablet and desktop layouts, board themes, dark palettes, resizable panels and configurable shortcuts. Android tablets adapt when rotated, where space permits.
 
 ## Get started
@@ -106,16 +76,18 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 1. **[Download SWHub](https://github.com/SoumyaK4/SWHub/releases/latest)** for Windows, Linux, macOS or Android.
 2. **Choose a starting point.** Open Puzzles for reading practice, Tools for study, Play for games, or Lectures for BadukTube videos. Puzzles, Joseki and Lectures offer their data downloads when first opened. Installed data works offline, puzzle-data updates take effect after restarting SWHub.
 3. **Set up KataGo when you need it.** Use desktop Auto Setup, Android Local KataGo, or a remote engine. Career and Subjects need both regular KataGo and HumanSL. The [cloud notebooks below](#free-cloud-katago) offer another way to get started.
-4. **Find help inside the app.** Open **Settings → FAQ** or the **?** button for detailed feature guides. On desktop, **F1** opens shortcut search and **F2** opens Settings. Other app shortcuts are opt-in.
+4. **Find help inside the app.** Open **Settings → FAQ** or the **?** button for detailed feature guides. On desktop, **F1** opens shortcut search, **F2** opens Settings, and **K** toggles KataGo suggestions after you answer a puzzle.
 
 > **First-time downloads and searches can take a while.** Puzzles, Joseki, Lectures and Pattern Search may feel slower after fresh downloads/updates and the first few times you use them. Things should speed up as SWHub reuses data it has already prepared.
 
-> **Android local KataGo is experimental.** Open **Settings → Local KataGo**, create or open a profile, then download and test an analysis model. Turn on **Use this profile** after it passes. Each profile stores its own downloads and results. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. Board analysis installs first. Choose **Download and test HumanSL** to add rank-based features locally. Smallest CPU board analysis can start with 768 MiB available. HumanSL, larger models, and GPU profiles require at least 1 GiB available at launch. Setup tests three positions from a 19×19 game. Phones with up to 4 GiB of RAM use one search thread. **Repair or update downloads** offers KataGo 1.19.0 for stock CPU and FP32 OpenCL. Available backends depend on your phone and the published downloads. Remote engines remain available.
+> On Android, open **Settings → Local KataGo**, create or open a profile, then download and test an analysis model. Turn on **Use this profile** after it passes. Each profile stores its own downloads and results. Smallest is the default and favors speed. Larger models offer stronger analysis and need more storage. Board analysis installs first. Choose **Download and test HumanSL** to add rank-based features locally. Smallest CPU board analysis can start with 768 MiB available. HumanSL, larger models, and GPU profiles require at least 1 GiB available at launch. Setup tests three positions from a 19×19 game. Phones with up to 4 GiB of RAM use one search thread. **Repair or update downloads** offers KataGo 1.19.0 for stock CPU and FP32 OpenCL. Available backends depend on your phone and the published downloads. Remote engines remain available.
 > On compatible Snapdragon devices, setup also tests the experimental Qualcomm NPU engines with the analysis model you choose. Converted models can give different results from the original weights.
 
 Requires Windows 10 1809+, macOS 11+ or Android 7+.
 
 On Linux, unlock your desktop keyring before opening SWHub. Saved server passwords use device secure storage and are not included in app backups.
+
+<a id="linux-appimage"></a>
 
 <details>
 <summary>Enable in-app Lectures playback on the Linux AppImage</summary>
