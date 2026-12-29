@@ -67,6 +67,20 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2027.01.01" date="2027-01-01">
+      <description>
+        <p>Before upgrading an existing installation, open SWHub 2026.12.22 on that device. Check your statistics and exam history, update puzzle data, restart, and export a fresh backup. Keep your original files.</p>
+        <ul>
+          <li>Desktop KataGo uses named profiles with separate engine settings and benchmark history. Auto Setup checks your hardware and selects the fastest verified setup for your model.</li>
+          <li>In Local Board, edit starting positions with Setup stones and save them in the SGF. Assign different move-navigation shortcuts for Local Board, Pattern Search, Teaching Board, and KataGo Contribution.</li>
+          <li>Review the last puzzle or retry earlier ones after your third failure in Breakthrough. Puzzles keeps your progress when replacing an older catalog.</li>
+          <li>Camera vs KataGo and Video to SGF recognise handicap setups and recover single-stone captures more reliably when the camera shifts.</li>
+          <li>KGS supports teaching games, Rengo, simuls, and shared reviews. Hosts can switch between simul boards in one workspace.</li>
+          <li>Choose from One-Color Go, Blind Go, Feidao, and Survival Go in unranked Career Mode.</li>
+        </ul>
+      </description>
+      <url type="details">https://github.com/SoumyaK4/SWHub/releases/tag/SWHub-v2027.01.01</url>
+    </release>
     <release version="2026.12.22" date="2026-12-22">
       <description>
         <p>Back up each existing installation and open this version before upgrading to 2027. Check your statistics and exam history, update puzzle data and restart SWHub. Export a fresh backup and keep the original.</p>
