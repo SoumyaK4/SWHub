@@ -28,13 +28,6 @@ SWHub is a personal Swiss army knife for **Go / Baduk / Weiqi**. To solve tsumeg
 
 ## SWHub at a glance
 
-<!-- <p align="center">
-  <a href="https://www.youtube.com/watch?v=VIDEO_ID">
-    <img src="https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg" alt="Watch the SWHub setup guide on YouTube" width="640">
-  </a><br>
-  <sub>Watch the features overview on YouTube.</sub>
-</p> -->
-
 <table width="100%">
   <tr>
     <td align="center">
@@ -117,6 +110,8 @@ On other distributions, use the equivalent WebKitGTK **4.1** and GStreamer packa
 ## Free Cloud KataGo
 
 Run KataGo remotely with Colab or Modal, then connect SWHub to the engine. Run the top notebook block to open buttons and settings fields for setup without editing code.
+
+<a href="https://www.youtube.com/watch?v=YCmElZ9TrBw" target="_blank">Click to Watch The Tutorial Video</a>
 
 | What you want to do | Guide |
 | --- | --- |

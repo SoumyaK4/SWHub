@@ -61,13 +61,11 @@ Most importantly, you won't have to repeat the full KataGo setup every time you 
 
 I've improved it enough so you don't have to look at bunch of code anymore haha. after running the first cell you get a GUI Control Centre.
 
+<a href="https://www.youtube.com/watch?v=YCmElZ9TrBw" target="_blank">Click to Watch The Tutorial Video</a>
+
 | Google Colab | Modal |
 | --- | --- |
 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SoumyaK4/SWHub/blob/SWHub/Docs/Free%20Cloud%20Katago/Analysis/Kata_Colab.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SoumyaK4/SWHub/blob/SWHub/Docs/Free%20Cloud%20Katago/Analysis/Kata_Modal.ipynb) |
-
-<a href="https://www.youtube.com/watch?v=YCmElZ9TrBw">
-  <img src="https://img.youtube.com/vi/YCmElZ9TrBw/hqdefault.jpg" alt="Watch the Remote KataGo setup guide on YouTube" width="640">
-</a>
 
 # Issues
 
