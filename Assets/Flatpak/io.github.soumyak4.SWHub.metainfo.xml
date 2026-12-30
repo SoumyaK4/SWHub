@@ -77,6 +77,7 @@
           <li>Camera vs KataGo and Video to SGF recognise handicap setups and recover single-stone captures more reliably when the camera shifts.</li>
           <li>KGS supports teaching games, Rengo, simuls, and shared reviews. Hosts can switch between simul boards in one workspace.</li>
           <li>Choose from One-Color Go, Blind Go, Feidao, and Survival Go in unranked Career Mode.</li>
+          <li>Katago Performance Report now Shows Pro, Top Pro and AI rank labels when it thinks the players played at that level.</li>
           <li>More app stability and performance improvements.</li>
         </ul>
       </description>

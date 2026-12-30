@@ -1,5 +1,66 @@
 # Changelog
 
+## 2027.01.01
+
+- Open 2026.12.22 on each existing installation before upgrading. Check your statistics, update puzzle data, restart and export a fresh backup. Use that version to prepare older backups and macOS libraries.
+- In-app release notes highlight important notices and stack download links on narrow screens.
+- Puzzles asks for a new download if your catalog predates 2026-12-20.1. Your saved progress stays on the device.
+- The Modal contribution notebook answers connection checks while the previous session shuts down and tells you when to retry. Redeploy the notebook to pick up the fix.
+  - Remote KataGo analysis keeps private links out of connection errors and releases pending connections when you close the engine or the connection times out.
+  - The Colab analysis and contribution notebooks wait for Cloudflare to connect before showing the tunnel link and clean up failed tunnel attempts.
+- After your third failure in Breakthrough, choose Review to retry the last puzzle or revisit earlier ones without changing your score.
+  - Fixed an intermittent save failure in Local Tsumego Collections when several solves or edits were saved at once.
+  - With **Randomize puzzle colors** on, each puzzle keeps its colors during review and whenever it appears again in the same session.
+  - The mouse wheel and Alt-click can no longer rewind an active puzzle attempt. Both still work during review.
+- Me loads your statistics once when you open it with puzzle data already available.
+- Fixed an error that could occur when leaving Topics or resizing the window while progress was loading.
+- Desktop Local KataGo now uses named profiles. After upgrading, open **Profiles & benchmarks** to select your existing files again or run setup. Switch profiles in Local KataGo. Each profile keeps its own settings and benchmark history and loads HumanSL alongside the main model.
+  - Choose **Auto Setup** in Local KataGo on desktop. It checks hardware and drivers, downloads missing packages and selects the fastest verified configuration for your model.
+  - In **Profiles & benchmarks**, set how many positions KataGo analyzes at once and how many search threads each position uses. The editor shows the total alongside your logical CPU count.
+  - Desktop setup supports NVIDIA TensorRT and offers a Homebrew Metal install on supported Apple Silicon Macs. On Linux x64 with Intel graphics, it can reuse OpenVINO and OpenCL launchers in `Documents/SWHub/Kata/engines/` with their private driver.
+  - Reviewing saved benchmark results leaves analysis running. Choose **Benchmark and tune** to retest the selected engine. Results missing a date, model or backend no longer appear or affect tuning.
+  - Desktop KataGo uses only the selected engine source. You can keep a saved remote address while using Local.
+- Android local KataGo uses named profiles. Older models or tuning results may need a fresh download or retest.
+  - Android Local and Remote now keep separate visit limits. Without saved local limits, Local starts at 48 fast visits and 96 maximum visits.
+  - On eligible Snapdragon 6-, 7-, and 8-series phones, Android Local KataGo tests experimental NPU analysis with CPU or GPU HumanSL and selects a validated profile based on the phone’s benchmark.
+- Long move numbers stay on one line in the KataGo navigation stone, even with larger text.
+  - KataGo shows suggested moves inside the selected region of interest. Choose **Clear region of interest** or press the same shortcut again to see whole-board suggestions.
+  - KataGo Teaching settings show the current value for each undo slider, including half steps.
+  - KataGo uses softer colors for Top, Policy and Ranks markers. Top and Ranks markers are more transparent without a label. Enable **Focus move** in Keyboard shortcuts to use the suggested Shift+F binding.
+  - Pausing or stopping continuous analysis keeps the deeper KataGo result for the current board position.
+  - During remote KataGo analysis, the board redraws less often behind open dialogs. Analysis continues throughout.
+- Choose **KataGo Evaluation** from the puzzle menu to toggle suggestions on the visible board. Press **K** after answering the puzzle to toggle it from the keyboard.
+  - Click the puzzle lightbulb again to hide the solution and stay on the current move.
+- Set move-navigation shortcuts separately for Local Board, Pattern Search, Teaching Board and KataGo Contribution. Open **Overrides for specific pages** under a move action in **Board & game tree**.
+- In Pattern Search, Full board shows the same letter wherever a symmetry-equivalent next move was played in the matching games. Choose any point with that letter to search the same group of moves.
+  - In Joseki, play either orientation of a corner opening, including both 3–4 and 4–3. You can start in any corner and follow the dictionary line in the orientation you played.
+- Enable **New game** for Local Board or **Pause or resume contribution** for KataGo Contribution in Keyboard shortcuts. Their suggested keys are Ctrl+N and Space.
+- In Local Board’s **SGF Tools**, choose **Setup stones** to place, recolor or remove starting stones and choose who plays first. The edit is undoable and saves in the SGF root. Later setup nodes keep their stone placements and removals when the starting position changes. Pasting a setup branch checks all of its stone instructions for duplicates.
+- Saved reviews retain HumanSL rank information when rounding puts a combined probability just above 100%.
+- Performance Report can show Pro, Top Pro or AI for 19×19 play that meets the strength thresholds. The whole-game and phase estimates use the existing KataGo analysis.
+  - The Rank radar recognizes more quiet development moves for Style and considers close local and distant alternatives for Judgment.
+  - **Fighting** appears on the Performance Report and Game Focus Home radars. Select it to review scored fights and point loss from saved analysis.
+  - Find rank stability under each player's collapsed **Details** on the Rank estimate cards.
+- Open **Unranked** in Career Mode to choose a variant and opponent rank in one dialog. **One-Color Go**, **Blind Go**, and **Feidao** offer opponent ranks from 15k to 9d. One-Color Go and Blind Go support 9×9, 13×13 and 19×19. Blind Go uses your ghost fade duration and plays the puzzle failure sound for illegal moves.
+  - Play unranked **Feidao** in Career Mode. Each side gets three bonus turns with three stones on a 13×13 board. After the game, step through the moves on the same board.
+  - Play unranked **Survival Go** in Career Mode. Choose Live as White or Kill as Black and one of ten 19×19 levels with opponent ranks from 15k to 7d.
+- Fixed a startup stall when the KataGo board needs to start the engine to play its first move.
+- Tygem, KGS and OGS refresh the displayed byo-yomi period when a turn ends between clock updates. Tygem play and watch rooms show the reduced period count as soon as the turn changes. OGS Watch keeps the active clock running through partial updates.
+  - In live games on Tygem, KGS, OGS and Pandanet, **Passed** stays beside the player’s name while you decide how to reply.
+  - KGS remembers your custom automatch settings on your account, handles provisional ranks, and shows concise connection errors.
+  - Use **Tournament** in KGS Watch to find tournament games. Closed and finished games disappear from Watch as KGS reports them.
+  - Open a KGS player’s offers from their profile, or create a game offer in a room. KGS challenges keep the opposing seat open until someone joins. Changed proposals ask for confirmation. Fixed an HTTP 400 error when submitting proposals.
+  - Browse tagged games on KGS player profiles and set or clear your own game tags. Create temporary rooms in Community, and use the room controls to edit the description, visibility, and private-room access as a room owner.
+  - KGS Play supports teaching, Rengo, and simul offers, including seat selection and Retry. Create a demonstration from the challenge dialog or start a shared review after a game.
+  - Hosting a KGS simul opens one workspace for your boards. Switch by opponent name, or let SWHub move to the next board where it’s your turn. Open a hosted simul from Ongoing to return to your boards.
+  - Change your KGS avatar from Profile. In Community, browse rooms by category, manage room owners, and pause incoming messages in a direct conversation.
+  - KGS shared reviews and demonstrations use the OGS review layout, with variations, annotations and chat in one drawer on small screens. Tagged games opens without a crash. KGS rooms and boards no longer play server audio.
+- Show star points on more square Go board sizes and in Variant Server replays and lecture previews. 
+- Update the BadukTube catalogue to 1,263 lectures, with 618,480 board positions across 1,216 indexed lectures.
+- Video to SGF and Camera vs KataGo recover single-stone captures more reliably when the camera shifts.
+  - Both camera tools recognize standard and freely placed handicap stones during setup review. Confirm **Handicap** to start with White to play and save the handicap count in the SGF.
+  - Camera recordings are less likely to mistake glare along the board edge for a white stone. Video to SGF gives consecutive same-color placements time to become clear before asking you to review a pass.
+
 ## 2026.12.22
 
 - Statistics opens older grading and endgame exam history without losing results or stopping on an unknown exam label.
