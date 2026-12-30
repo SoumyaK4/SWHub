@@ -1,12 +1,14 @@
 # Two Free Ways to Run KataGo on Cloud/Remote GPU
 
-```Last updated: 22 Dec 2026, Katago v1.19.0```
+```Last updated: 30 Dec 2026, Katago v1.19.0```
 
 These two options can be used **individually or together**, depending on how much cloud GPU time you need.
 
 The latest version tested on [SWHub](https://github.com/SoumyaK4/SWHub), but should work fine in Katrain or similar apps that supports JSON based Remote KataGo.
 
 ```Note: Contribution to Katago via this method only works in SWHub ATM as of my knowledge```
+
+<a href="https://www.youtube.com/watch?v=YCmElZ9TrBw" target="_blank">Click to Watch The Tutorial Video</a>
 
 ## 1. Google Colab
 
@@ -60,8 +62,6 @@ Most importantly, you won't have to repeat the full KataGo setup every time you 
 # Setup & Video Guide
 
 I've improved it enough so you don't have to look at bunch of code anymore haha. after running the first cell you get a GUI Control Centre.
-
-<a href="https://www.youtube.com/watch?v=YCmElZ9TrBw" target="_blank">Click to Watch The Tutorial Video</a>
 
 | What you want to do | Google Colab | Modal |
 | --- | --- | --- |
